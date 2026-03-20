@@ -1,0 +1,5 @@
+flask==2.3.0
+pandas==1.5.3
+numpy==1.24.1
+python-dotenv==0.21.0
+# scikit-learn removed because not needed and may not build on Python 3.13
